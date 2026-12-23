@@ -1,0 +1,46 @@
+package com.phegon.PhegonAirline.dtos;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.phegon.PhegonAirline.entities.Role;
+import com.phegon.PhegonAirline.enums.AuthMethod;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class UserDTO {
+
+
+    private Long id;
+
+
+    private String name;
+
+    private String email;
+    private String phoneNumber;
+
+    //Write-only: Included when receiving data, excluded when sending data
+    //Only used for writing (deserialization), ignored during reading (serialization)
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
+    private String password;
+    private boolean emailVerified;
+
+    //FOR OATH 2 authentication
+
+    private AuthMethod provider;
+    private String providerId; //ID from OAuth provider
+
+    private List<Role> roles;
+
+    private boolean active;
+
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+}
