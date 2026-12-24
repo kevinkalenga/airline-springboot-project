@@ -14,7 +14,7 @@ import java.util.List;
 
 @Entity
 @Data
-@Table(name="users")
+@Table(name="flights")
 @AllArgsConstructor
 @NoArgsConstructor
 public class Flight {

@@ -1,22 +1,18 @@
 package com.phegon.PhegonAirline.dtos;
 
-import com.phegon.PhegonAirline.entities.Airport;
-import com.phegon.PhegonAirline.entities.User;
 import com.phegon.PhegonAirline.enums.FlightStatus;
-import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.util.ArrayList;
 import java.util.List;
 
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class flightDTO {
+public class FlightDTO {
 
 
     private Long id;
