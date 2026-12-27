@@ -3,13 +3,11 @@ package com.phegon.PhegonAirline.dtos;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.phegon.PhegonAirline.entities.Role;
 import com.phegon.PhegonAirline.enums.AuthMethod;
-
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
-
 import java.util.List;
 
 @Data

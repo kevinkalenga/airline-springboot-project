@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 
 @Entity
 @Data
-@Table(name="passengers")
+@Table(name = "passengers")
 @AllArgsConstructor
 @NoArgsConstructor
 public class Passenger {

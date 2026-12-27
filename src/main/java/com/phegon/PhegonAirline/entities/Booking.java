@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 @Entity
 @Data
-@Table(name="bookings")
+@Table(name = "bookings")
 @AllArgsConstructor
 @NoArgsConstructor
 public class Booking {
@@ -21,7 +21,7 @@ public class Booking {
     private Long id;
 
     @Column(unique = true, nullable = false)
-    private  String bookingReference;
+    private String bookingReference;
 
     //Many bookings can belong to one user
     @ManyToOne

@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 public class CreateFlightRequest {
-
+    //This id is important if you want to update a flight
     private Long id;
 
     private FlightStatus status;
@@ -41,5 +41,6 @@ public class CreateFlightRequest {
     @Positive(message = "Base price must be positive")
     private BigDecimal basePrice;
 
+    //if you want to create a flight you need pilotId
     private Long pilotId;
 }

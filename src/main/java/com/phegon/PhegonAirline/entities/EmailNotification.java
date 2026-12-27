@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 
 @Entity
 @Data
-@Table(name="email_notification")
+@Table(name = "email_notification")
 @AllArgsConstructor
 @NoArgsConstructor
 public class EmailNotification {

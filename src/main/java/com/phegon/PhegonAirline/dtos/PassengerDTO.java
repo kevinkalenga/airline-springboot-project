@@ -2,7 +2,6 @@ package com.phegon.PhegonAirline.dtos;
 
 
 import com.phegon.PhegonAirline.enums.PassengerType;
-
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
