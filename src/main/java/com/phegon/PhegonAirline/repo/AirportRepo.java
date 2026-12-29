@@ -8,5 +8,5 @@ import java.util.Optional;
 public interface AirportRepo extends JpaRepository<Airport, Long> {
 
 
-    Optional<Airport> findByIaTaCode(Long iataCode);
+    Optional<Airport> findByIataCode(String iataCode);
 }

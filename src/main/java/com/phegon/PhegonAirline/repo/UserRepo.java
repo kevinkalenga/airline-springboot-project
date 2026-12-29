@@ -19,6 +19,10 @@ public interface UserRepo extends JpaRepository<User, Long> {
 
     boolean existsByEmail(String email);
 
-    @Query("SELECT u FROM User u JOIN u.roles WHERE r.name = :roleName")
+    // Recherche les utilisateurs possédant un rôle donné.
+    // @Query définit une requête JPQL personnalisée.
+    // JOIN permet de parcourir les rôles associés à chaque utilisateur.
+    // @Param transmet le nom du rôle à la requête.
+    @Query("SELECT u FROM User u JOIN u.roles r WHERE r.name = :roleName")
     List<User> findByRoleName(@Param("roleName") String roleName);
 }
