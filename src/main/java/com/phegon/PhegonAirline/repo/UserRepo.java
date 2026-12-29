@@ -10,6 +10,10 @@ import java.util.Optional;
 
 public interface UserRepo extends JpaRepository<User, Long> {
 
+    // Le Repository est une interface qui permet d'interagir avec la base de données.
+    // Il assure l'accès aux données (CRUD : créer, lire, modifier, supprimer).
+    // Spring Data JPA fournit automatiquement les méthodes de base.
+    // Il permet de séparer la logique d'accès aux données de la logique métier.
 
     Optional<User> findByEmail(String email);
 
